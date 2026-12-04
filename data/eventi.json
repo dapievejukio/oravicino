@@ -911,8 +911,8 @@
     "area": "Piazza S. Maria Maggiore",
     "dateStart": "2026-12-05",
     "dateEnd": "2026-12-05",
-    "timeStart": "18:00",
-    "timeEnd": "20:00",
+    "timeStart": "17:00",
+    "timeEnd": "19:00",
     "originalDateStart": "2026-12-05",
     "originalDateEnd": "2026-12-05",
     "ongoing": false,
@@ -929,7 +929,7 @@
     "url": "/Eventi/Concerto-Sugar-Tribute-Band",
     "source": "Agenda Trento",
     "sourceUrl": "/Eventi/Concerto-Sugar-Tribute-Band",
-    "modified": "2026-11-16T15:21:27+01:00"
+    "modified": "2026-12-04T09:27:28+01:00"
   },
   {
     "id": "trento-6114",
@@ -4846,7 +4846,7 @@
     "url": "/Eventi/Suoni-dal-Doss-Trento",
     "source": "Agenda Trento",
     "sourceUrl": "/Eventi/Suoni-dal-Doss-Trento",
-    "modified": "2026-10-23T10:41:02+02:00"
+    "modified": "2026-12-04T12:18:37+01:00"
   },
   {
     "id": "trento-6288",
