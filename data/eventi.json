@@ -343,6 +343,38 @@
     "modified": "2026-12-09T10:28:40+01:00"
   },
   {
+    "id": "trento-6572",
+    "sourceId": 6572,
+    "title": "Presentazione del libro “Il potere dell’acqua. Storia dell’idroelettrico in Trentino. Da Ponte Cornicchio a Dolomiti Energia (1890-2026)”.",
+    "category": "Cultura",
+    "description": "Con la pubblicazione di Il potere dell’acqua, Alberto Ianes ripercorre 136 anni di storia dell’idroelettrico trentino e offre una chiave di lettura per le scelte che attendono oggi il territorio.",
+    "venue": "Sede della Fondazione Caritro",
+    "address": "Sede della Fondazione Caritro",
+    "city": "Trento",
+    "area": "Sede della Fondazione Caritro",
+    "dateStart": "2026-12-10",
+    "dateEnd": "2026-12-10",
+    "timeStart": "17:30",
+    "timeEnd": "19:30",
+    "originalDateStart": "2026-12-10",
+    "originalDateEnd": "2026-12-10",
+    "ongoing": false,
+    "price": "Gratis",
+    "lat": 46.066967,
+    "lng": 11.122536,
+    "tags": [
+      "cultura",
+      "gratis",
+      "evento-culturale",
+      "acqua"
+    ],
+    "image": null,
+    "url": "/Eventi/Presentazione-del-libro-Il-potere-dell-acqua.-Storia-dell-idroelettrico-in-Trentino.-Da-Ponte-Cornicchio-a-Dolomiti-Energia-1890-2026",
+    "source": "Agenda Trento",
+    "sourceUrl": "/Eventi/Presentazione-del-libro-Il-potere-dell-acqua.-Storia-dell-idroelettrico-in-Trentino.-Da-Ponte-Cornicchio-a-Dolomiti-Energia-1890-2026",
+    "modified": "2026-12-10T13:49:11+01:00"
+  },
+  {
     "id": "trento-6553",
     "sourceId": 6553,
     "title": "Notturni d’Arte – ”La natività di Gesù” di Giambettino Cignaroli (1746)",
@@ -1673,39 +1705,6 @@
     "modified": "2026-10-08T11:52:06+02:00"
   },
   {
-    "id": "trento-6488",
-    "sourceId": 6488,
-    "title": "Le Creazioni di MariaRosa: Addobbi, Angioletti e Quadretti Natalizi",
-    "category": "Cultura",
-    "description": "Un appuntamento dedicato all'artigianato artistico e alla poesia del fatto a mano: addobbi, angioletti e quadretti natalizi che, uniti insieme, ci raccontano le mille storie del Natale.",
-    "venue": "Piazza S. Maria Maggiore",
-    "address": "Piazza S. Maria Maggiore",
-    "city": "Trento",
-    "area": "Piazza S. Maria Maggiore",
-    "dateStart": "2026-12-14",
-    "dateEnd": "2026-12-14",
-    "timeStart": "10:00",
-    "timeEnd": "18:30",
-    "originalDateStart": "2026-12-14",
-    "originalDateEnd": "2026-12-14",
-    "ongoing": false,
-    "price": "Gratis",
-    "lat": 46.068597,
-    "lng": 11.119044,
-    "tags": [
-      "cultura",
-      "gratis",
-      "evento-culturale",
-      "natale",
-      "tempo-libero"
-    ],
-    "image": null,
-    "url": "/Eventi/Le-Creazioni-di-MariaRosa-Addobbi-Angioletti-e-Quadretti-Natalizi2",
-    "source": "Agenda Trento",
-    "sourceUrl": "/Eventi/Le-Creazioni-di-MariaRosa-Addobbi-Angioletti-e-Quadretti-Natalizi2",
-    "modified": "2026-11-27T12:10:03+01:00"
-  },
-  {
     "id": "trento-6507",
     "sourceId": 6507,
     "title": "Arte del puntinismo con colori acrilici",
@@ -1736,6 +1735,39 @@
     "source": "Agenda Trento",
     "sourceUrl": "/Eventi/Arte-del-puntinismo-con-colori-acrilici",
     "modified": "2026-12-09T09:59:25+01:00"
+  },
+  {
+    "id": "trento-6488",
+    "sourceId": 6488,
+    "title": "Le Creazioni di MariaRosa: Addobbi, Angioletti e Quadretti Natalizi",
+    "category": "Cultura",
+    "description": "Un appuntamento dedicato all'artigianato artistico e alla poesia del fatto a mano: addobbi, angioletti e quadretti natalizi che, uniti insieme, ci raccontano le mille storie del Natale.",
+    "venue": "Piazza S. Maria Maggiore",
+    "address": "Piazza S. Maria Maggiore",
+    "city": "Trento",
+    "area": "Piazza S. Maria Maggiore",
+    "dateStart": "2026-12-14",
+    "dateEnd": "2026-12-14",
+    "timeStart": "10:00",
+    "timeEnd": "19:00",
+    "originalDateStart": "2026-12-14",
+    "originalDateEnd": "2026-12-14",
+    "ongoing": false,
+    "price": "Gratis",
+    "lat": 46.068597,
+    "lng": 11.119044,
+    "tags": [
+      "cultura",
+      "gratis",
+      "evento-culturale",
+      "natale",
+      "tempo-libero"
+    ],
+    "image": null,
+    "url": "/Eventi/Le-Creazioni-di-MariaRosa-Addobbi-Angioletti-e-Quadretti-Natalizi2",
+    "source": "Agenda Trento",
+    "sourceUrl": "/Eventi/Le-Creazioni-di-MariaRosa-Addobbi-Angioletti-e-Quadretti-Natalizi2",
+    "modified": "2026-12-10T11:44:44+01:00"
   },
   {
     "id": "trento-6449",
@@ -3703,7 +3735,7 @@
     "url": "/Eventi/Crea-il-francobollo-per-il-tuo-biglietto-di-auguri",
     "source": "Agenda Trento",
     "sourceUrl": "/Eventi/Crea-il-francobollo-per-il-tuo-biglietto-di-auguri",
-    "modified": "2026-11-17T15:28:15+01:00"
+    "modified": "2026-12-10T09:08:02+01:00"
   },
   {
     "id": "trento-6467",
