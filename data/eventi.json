@@ -860,7 +860,7 @@
     "url": "/Eventi/Un-filo-rosso-che-ci-unisce-un-albero-costruito-insieme",
     "source": "Agenda Trento",
     "sourceUrl": "/Eventi/Un-filo-rosso-che-ci-unisce-un-albero-costruito-insieme",
-    "modified": "2026-12-14T13:53:14+01:00"
+    "modified": "2026-12-16T10:50:52+01:00"
   },
   {
     "id": "trento-6577",
@@ -1593,38 +1593,6 @@
     "source": "Agenda Trento",
     "sourceUrl": "/Eventi/Festa-di-Natale-allo-Spazio-Oltre",
     "modified": "2026-12-15T16:41:44+01:00"
-  },
-  {
-    "id": "trento-6382",
-    "sourceId": 6382,
-    "title": "Il libro vagante a Natale",
-    "category": "Cultura",
-    "description": "Performance itinerante di racconti",
-    "venue": "Piazza S. Maria Maggiore",
-    "address": "Piazza S. Maria Maggiore",
-    "city": "Trento",
-    "area": "Piazza S. Maria Maggiore",
-    "dateStart": "2026-12-19",
-    "dateEnd": "2026-12-19",
-    "timeStart": "15:30",
-    "timeEnd": "18:00",
-    "originalDateStart": "2026-12-19",
-    "originalDateEnd": "2026-12-19",
-    "ongoing": false,
-    "price": "Gratis",
-    "lat": 46.068597,
-    "lng": 11.119044,
-    "tags": [
-      "cultura",
-      "gratis",
-      "evento-culturale",
-      "natale"
-    ],
-    "image": null,
-    "url": "/Eventi/Il-libro-vagante-a-Natale3",
-    "source": "Agenda Trento",
-    "sourceUrl": "/Eventi/Il-libro-vagante-a-Natale3",
-    "modified": "2026-11-18T10:02:37+01:00"
   },
   {
     "id": "trento-6341",
@@ -2459,6 +2427,38 @@
     "modified": "2026-11-19T14:35:39+01:00"
   },
   {
+    "id": "trento-6382",
+    "sourceId": 6382,
+    "title": "Il libro vagante a Natale",
+    "category": "Cultura",
+    "description": "Performance itinerante di racconti",
+    "venue": "Piazza S. Maria Maggiore",
+    "address": "Piazza S. Maria Maggiore",
+    "city": "Trento",
+    "area": "Piazza S. Maria Maggiore",
+    "dateStart": "2026-12-25",
+    "dateEnd": "2026-12-25",
+    "timeStart": "15:30",
+    "timeEnd": "18:30",
+    "originalDateStart": "2026-12-25",
+    "originalDateEnd": "2026-12-25",
+    "ongoing": false,
+    "price": "Gratis",
+    "lat": 46.068597,
+    "lng": 11.119044,
+    "tags": [
+      "cultura",
+      "gratis",
+      "evento-culturale",
+      "natale"
+    ],
+    "image": null,
+    "url": "/Eventi/Il-libro-vagante-a-Natale3",
+    "source": "Agenda Trento",
+    "sourceUrl": "/Eventi/Il-libro-vagante-a-Natale3",
+    "modified": "2026-12-16T10:42:37+01:00"
+  },
+  {
     "id": "trento-4565",
     "sourceId": 4565,
     "title": "Mercato contadino di piazza Dante",
@@ -3183,6 +3183,38 @@
     "source": "Agenda Trento",
     "sourceUrl": "/Eventi/Mercato-dell-economia-solidale65",
     "modified": "2026-06-23T16:37:06+02:00"
+  },
+  {
+    "id": "trento-6630",
+    "sourceId": 6630,
+    "title": "Capodanno 2027",
+    "category": "Musica",
+    "description": "Festa in piazza fino alle due insieme al gruppo If Sara Wakes Up, al dj Daniele Battan e al duo romano formato da Moschini e Prezioso",
+    "venue": "Piazza Duomo",
+    "address": "Piazza Duomo",
+    "city": "Trento",
+    "area": "Piazza Duomo",
+    "dateStart": "2026-12-31",
+    "dateEnd": "2027-01-01",
+    "timeStart": "19:00",
+    "timeEnd": "02:00",
+    "originalDateStart": "2026-12-31",
+    "originalDateEnd": "2027-01-01",
+    "ongoing": false,
+    "price": "Gratis",
+    "lat": 46.067403,
+    "lng": 11.121251,
+    "tags": [
+      "musica",
+      "gratis",
+      "evento-sociale",
+      "tempo-libero"
+    ],
+    "image": null,
+    "url": "/Eventi/Capodanno-2027",
+    "source": "Agenda Trento",
+    "sourceUrl": "/Eventi/Capodanno-2027",
+    "modified": "2026-12-16T13:54:52+01:00"
   },
   {
     "id": "trento-6352",
