@@ -371,7 +371,7 @@
     "url": "/Eventi/Sidro-Strudel",
     "source": "Agenda Trento",
     "sourceUrl": "/Eventi/Sidro-Strudel",
-    "modified": "2026-11-27T12:10:45+01:00"
+    "modified": "2026-12-18T09:27:48+01:00"
   },
   {
     "id": "trento-6512",
@@ -436,7 +436,7 @@
     "url": "/Eventi/Se-ti-sposo-mi-rovino",
     "source": "Agenda Trento",
     "sourceUrl": "/Eventi/Se-ti-sposo-mi-rovino",
-    "modified": "2026-11-05T16:25:42+01:00"
+    "modified": "2026-12-18T09:33:40+01:00"
   },
   {
     "id": "trento-4564",
@@ -1031,7 +1031,7 @@
     "url": "/Eventi/Crea-il-francobollo-per-il-tuo-biglietto-di-auguri",
     "source": "Agenda Trento",
     "sourceUrl": "/Eventi/Crea-il-francobollo-per-il-tuo-biglietto-di-auguri",
-    "modified": "2026-12-10T09:08:02+01:00"
+    "modified": "2026-12-18T12:35:18+01:00"
   },
   {
     "id": "trento-6467",
@@ -1234,7 +1234,7 @@
     "url": "/Eventi/Crea-il-francobollo-per-il-tuo-biglietto-di-auguri2",
     "source": "Agenda Trento",
     "sourceUrl": "/Eventi/Crea-il-francobollo-per-il-tuo-biglietto-di-auguri2",
-    "modified": "2026-11-18T13:35:02+01:00"
+    "modified": "2026-12-18T12:35:53+01:00"
   },
   {
     "id": "trento-6392",
@@ -1242,10 +1242,10 @@
     "title": "Presepe vivente",
     "category": "Cultura",
     "description": "Sesta edizione",
-    "venue": "Piazza di Piedicastello",
-    "address": "Piazza di Piedicastello",
+    "venue": "Chiesa di Cristo Re",
+    "address": "Chiesa di Cristo Re",
     "city": "Trento",
-    "area": "Piazza di Piedicastello",
+    "area": "Chiesa di Cristo Re",
     "dateStart": "2026-12-20",
     "dateEnd": "2026-12-20",
     "timeStart": "16:00",
@@ -1254,8 +1254,8 @@
     "originalDateEnd": "2026-12-20",
     "ongoing": false,
     "price": "Gratis",
-    "lat": 46.070983,
-    "lng": 11.113653,
+    "lat": 46.077667,
+    "lng": 11.117879,
     "tags": [
       "cultura",
       "gratis",
@@ -1266,7 +1266,7 @@
     "url": "/Eventi/Presepe-vivente2",
     "source": "Agenda Trento",
     "sourceUrl": "/Eventi/Presepe-vivente2",
-    "modified": "2026-11-19T10:53:53+01:00"
+    "modified": "2026-12-18T10:55:24+01:00"
   },
   {
     "id": "trento-6106",
@@ -1297,7 +1297,7 @@
     "url": "/Eventi/Romeo-e-Giulietta-Balletto-di-Mosca-Russian-Classical-Ballet",
     "source": "Agenda Trento",
     "sourceUrl": "/Eventi/Romeo-e-Giulietta-Balletto-di-Mosca-Russian-Classical-Ballet",
-    "modified": "2026-11-16T11:42:29+01:00"
+    "modified": "2026-12-18T09:36:41+01:00"
   },
   {
     "id": "trento-6355",
@@ -1424,7 +1424,7 @@
     "url": "/Eventi/La-Luce-delle-Fatine-nel-Cristallo-d-Inverno3",
     "source": "Agenda Trento",
     "sourceUrl": "/Eventi/La-Luce-delle-Fatine-nel-Cristallo-d-Inverno3",
-    "modified": "2026-11-27T12:18:49+01:00"
+    "modified": "2026-12-18T12:31:33+01:00"
   },
   {
     "id": "trento-6452",
@@ -1563,7 +1563,7 @@
     "url": "/Eventi/La-Luce-delle-Fatine-nel-Cristallo-d-Inverno4",
     "source": "Agenda Trento",
     "sourceUrl": "/Eventi/La-Luce-delle-Fatine-nel-Cristallo-d-Inverno4",
-    "modified": "2026-11-27T12:19:21+01:00"
+    "modified": "2026-12-18T12:37:56+01:00"
   },
   {
     "id": "trento-6552",
@@ -2972,7 +2972,7 @@
     "url": "/Eventi/La-Luce-delle-Fatine-nel-Cristallo-d-Inverno5",
     "source": "Agenda Trento",
     "sourceUrl": "/Eventi/La-Luce-delle-Fatine-nel-Cristallo-d-Inverno5",
-    "modified": "2026-11-27T12:20:05+01:00"
+    "modified": "2026-12-18T12:38:39+01:00"
   },
   {
     "id": "trento-6289",
@@ -3131,7 +3131,7 @@
     "url": "/Eventi/La-Luce-delle-Fatine-nel-Cristallo-d-Inverno6",
     "source": "Agenda Trento",
     "sourceUrl": "/Eventi/La-Luce-delle-Fatine-nel-Cristallo-d-Inverno6",
-    "modified": "2026-11-27T12:20:38+01:00"
+    "modified": "2026-12-18T12:39:22+01:00"
   },
   {
     "id": "trento-6372",
