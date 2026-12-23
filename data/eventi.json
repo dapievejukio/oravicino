@@ -96,7 +96,7 @@
     "url": "/Eventi/Camminata-metabolica-in-piazza2",
     "source": "Agenda Trento",
     "sourceUrl": "/Eventi/Camminata-metabolica-in-piazza2",
-    "modified": "2026-11-17T16:19:41+01:00"
+    "modified": "2026-12-23T16:05:45+01:00"
   },
   {
     "id": "trento-3550",
@@ -784,6 +784,39 @@
     "source": "Agenda Trento",
     "sourceUrl": "/Eventi/Una-renna-alla-vecchia-fattoria2",
     "modified": "2026-11-09T15:37:34+01:00"
+  },
+  {
+    "id": "trento-6652",
+    "sourceId": 6652,
+    "title": "Giornata sulla neve alle Viote",
+    "category": "Sport",
+    "description": "Una giornata dedicata ai giovani dagli 11 ai 17 anni, residenti nel Comune di Trento, per scoprire la montagna d’inverno.",
+    "venue": "monte bondone",
+    "address": "monte bondone",
+    "city": "Trento",
+    "area": "monte bondone",
+    "dateStart": "2026-12-29",
+    "dateEnd": "2026-12-29",
+    "timeStart": "08:30",
+    "timeEnd": "17:00",
+    "originalDateStart": "2026-12-29",
+    "originalDateEnd": "2026-12-29",
+    "ongoing": false,
+    "price": "Evento gratuito, ma i posti sono limitati. È possibile iscriversi mandando un’email a areaprogetti.arianna@gmail.com o chiamando il numero 340 3442400.",
+    "lat": 46.021615,
+    "lng": 11.043338,
+    "tags": [
+      "sport",
+      "evento-sportivo",
+      "giovani",
+      "montagna",
+      "tempo-libero"
+    ],
+    "image": null,
+    "url": "/Eventi/Giornata-sulla-neve-alle-Viote",
+    "source": "Agenda Trento",
+    "sourceUrl": "/Eventi/Giornata-sulla-neve-alle-Viote",
+    "modified": "2026-12-23T15:00:23+01:00"
   },
   {
     "id": "trento-6506",
